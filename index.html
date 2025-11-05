@@ -3,104 +3,179 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Penerimaan Peserta Didik Baru (PPDB)</title>
+  <title>PPDB SMKN 8 JEMBER</title>
   <style>
-    body {
-      font-family: Arial, sans-serif;
+    * {
       margin: 0;
-      background: #f4f6f8;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #f5f7fa;
+      color: #333;
     }
 
     header {
-      background: linear-gradient(90deg, #007bff, #00bfff);
+      background: linear-gradient(90deg, #004aad, #00c6ff);
       color: white;
       text-align: center;
-      padding: 50px 20px;
+      padding: 60px 20px;
     }
 
     header h1 {
       font-size: 2.5em;
-      margin: 0;
+      margin-bottom: 10px;
     }
 
     header p {
-      font-size: 1.2em;
+      font-size: 1.1em;
+    }
+
+    nav {
+      background-color: #00337c;
+      text-align: center;
+      padding: 12px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
     }
 
     section {
-      padding: 40px 20px;
+      padding: 50px 20px;
       text-align: center;
     }
 
-    .about, .info, .contact {
+    .jurusan {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .card {
       background: white;
-      margin: 20px auto;
-      padding: 20px;
       border-radius: 15px;
-      max-width: 800px;
-      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      padding: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
     }
 
-    h2 {
-      color: #007bff;
+    .card:hover {
+      transform: scale(1.05);
     }
 
-    button {
-      background: #007bff;
+    .card h3 {
+      color: #004aad;
+      margin-bottom: 10px;
+    }
+
+    .daftar {
+      background: linear-gradient(90deg, #00c6ff, #0072ff);
       color: white;
-      border: none;
-      padding: 15px 25px;
-      font-size: 1em;
-      border-radius: 8px;
-      cursor: pointer;
+      padding: 60px 20px;
+      border-radius: 10px;
     }
 
-    button:hover {
-      background: #0056b3;
+    .daftar a {
+      display: inline-block;
+      background: white;
+      color: #004aad;
+      text-decoration: none;
+      padding: 12px 28px;
+      border-radius: 30px;
+      font-weight: bold;
+      margin-top: 15px;
+      transition: 0.3s;
+    }
+
+    .daftar a:hover {
+      background: #004aad;
+      color: white;
     }
 
     footer {
-      background: #007bff;
+      background: #002b80;
       color: white;
       text-align: center;
-      padding: 15px;
-      margin-top: 30px;
+      padding: 20px;
+      margin-top: 40px;
+      font-size: 0.9em;
     }
   </style>
 </head>
 <body>
-
   <header>
-    <h1>PPDB 2025 - SMK Harapan Bangsa</h1>
-    <p>Bergabunglah bersama kami untuk meraih masa depan gemilang!</p>
-    <button>Daftar Sekarang</button>
+    <h1>PPDB SMKN 8 JEMBER</h1>
+    <p>Penerimaan Peserta Didik Baru Tahun Pelajaran 2025/2026</p>
   </header>
 
-  <section class="about">
-    <h2>Tentang Sekolah</h2>
-    <p>SMK Harapan Bangsa adalah sekolah kejuruan unggulan yang berfokus pada pengembangan keterampilan dan karakter siswa agar siap kerja, siap kuliah, dan siap wirausaha.</p>
+  <nav>
+    <a href="#beranda">Beranda</a>
+    <a href="#jurusan">Jurusan</a>
+    <a href="#pendaftaran">Pendaftaran</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+
+  <section id="beranda">
+    <h2>Selamat Datang di SMKN 8 Jember</h2>
+    <p>SMKN 8 Jember membuka Penerimaan Peserta Didik Baru (PPDB) Tahun Pelajaran 2025/2026.<br>
+    Mari bergabung dan wujudkan masa depan cemerlangmu bersama kami!</p>
   </section>
 
-  <section class="info">
-    <h2>Informasi Pendaftaran</h2>
-    <p>Pendaftaran dibuka mulai <b>1 Januari – 30 Juni 2025</b>.</p>
-    <ul style="text-align:left; display:inline-block;">
-      <li>Persyaratan: Fotokopi Ijazah, Akta Kelahiran, dan Kartu Keluarga</li>
-      <li>Biaya pendaftaran: Rp 100.000</li>
-      <li>Tempat: Ruang Tata Usaha SMK Harapan Bangsa</li>
-    </ul>
+  <section id="jurusan">
+    <h2>Program Keahlian / Jurusan</h2>
+    <div class="jurusan">
+      <div class="card">
+        <h3>Rekayasa Perangkat Lunak (RPL)</h3>
+        <p>Mempelajari pembuatan aplikasi, website, dan sistem berbasis teknologi digital.</p>
+      </div>
+      <div class="card">
+        <h3>Teknik Komputer dan Jaringan (TKJ)</h3>
+        <p>Mempelajari jaringan komputer, server, dan keamanan sistem jaringan.</p>
+      </div>
+      <div class="card">
+        <h3>Agribisnis Tanaman Pangan dan Hortikultura (ATPH)</h3>
+        <p>Fokus pada budidaya tanaman pangan, sayur, dan buah untuk mendukung pertanian modern.</p>
+      </div>
+      <div class="card">
+        <h3>Agribisnis Tanaman Perkebunan (APT)</h3>
+        <p>Mempelajari pengelolaan dan pengolahan hasil tanaman perkebunan seperti kopi dan kakao.</p>
+      </div>
+      <div class="card">
+        <h3>Desain Komunikasi Visual (DKV)</h3>
+        <p>Mempelajari desain grafis, ilustrasi, fotografi, dan komunikasi visual kreatif.</p>
+      </div>
+      <div class="card">
+        <h3>Teknik Kendaraan Ringan (TKR)</h3>
+        <p>Mempelajari sistem dan perawatan mobil serta teknologi otomotif modern.</p>
+      </div>
+      <div class="card">
+        <h3>Teknik dan Bisnis Sepeda Motor (TSM)</h3>
+        <p>Fokus pada servis, perawatan, dan kewirausahaan di bidang otomotif roda dua.</p>
+      </div>
+    </div>
   </section>
 
-  <section class="contact">
-    <h2>Kontak Kami</h2>
-    <p>📍 Alamat: Jl. Pendidikan No. 45, Kota Maju</p>
-    <p>📞 Telepon: 0812-3456-7890</p>
-    <p>✉ Email: ppdb@smkharapanbangsa.sch.id</p>
+  <section class="daftar" id="pendaftaran">
+    <h2>Segera Daftarkan Diri Anda!</h2>
+    <p>Pendaftaran dibuka mulai <b>1 Maret – 30 April 2025</b> secara online melalui situs resmi PPDB Jawa Timur.</p>
+    <a href="https://ppdb.jatimprov.go.id" target="_blank">Daftar Sekarang</a>
   </section>
 
-  <footer>
-    <p>&copy; 2025 SMK Harapan Bangsa | Penerimaan Peserta Didik Baru</p>
+  <footer id="kontak">
+    <p>📍 Alamat: Jl. Contoh Raya No. 8, Jember, Jawa Timur</p>
+    <p>📞 Telp: (0331) 123456 | ✉ Email: info@smkn8jember.sch.id</p>
+    <p>&copy; 2025 SMKN 8 Jember. All Rights Reserved.</p>
   </footer>
-
 </body>
 </html>
