@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Layout Grid</title>
+<style>
+  .container {
+    display: grid;
+    grid-template-areas:
+      "header header"
+      "main sidebar"
+      "footer footer";
+    grid-template-columns: 2fr 1fr;
+    gap: 10px;
+  }
+
+  header { grid-area: header; background: #6aa84f; padding: 20px; }
+  main   { grid-area: main; background: #a4c2f4; padding: 20px; }
+  aside  { grid-area: sidebar; background: #ffe599; padding: 20px; }
+  footer { grid-area: footer; background: #b4a7d6; padding: 20px; }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>Header</header>
+    <main>Konten Utama</main>
+    <aside>Sidebar</aside>
+    <footer>Footer</footer>
+  </div>
+</body>
+</html>

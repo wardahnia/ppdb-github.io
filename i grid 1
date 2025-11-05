@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    .container {
+      display: grid;
+      grid-template-columns: 1fr 1fr; /* 2 kolom */
+      gap: 10px;
+    }
+    .item {
+      background-color: lightblue;
+      padding: 20px;
+      text-align: center;
+      border: 1px solid #333;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="item">Kolom 1</div>
+    <div class="item">Kolom 2</div>
+  </div>
+</body>
+</html>

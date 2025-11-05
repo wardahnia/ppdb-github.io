@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Implementasi Grid</title>
+  <style>
+    .container {
+      display: grid;
+      gap: 10px; /* jarak antar kolom */
+    }
+
+    /* Baris 1: 2 kolom */
+    .row-1 {
+      display: grid;
+      grid-template-columns: 1fr 1fr; /* 2 kolom sama lebar */
+      gap: 10px;
+    }
+
+    /* Baris 2: 3 kolom */
+    .row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr; /* 3 kolom sama lebar */
+      gap: 10px;
+    }
+
+    .box {
+      background-color: lightblue;
+      border: 2px solid #333;
+      padding: 20px;
+      text-align: center;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="row-1">
+      <div class="box">Kolom 1</div>
+      <div class="box">Kolom 2</div>
+    </div>
+
+    <div class="row-2">
+      <div class="box">Kolom 1</div>
+      <div class="box">Kolom 2</div>
+      <div class="box">Kolom 3</div>
+    </div>
+  </div>
+</body>
+</html>
